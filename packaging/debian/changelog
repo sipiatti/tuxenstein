@@ -1,0 +1,17 @@
+tuxenstein (0.4.2) unstable; urgency=medium
+
+  * Fix: a secret push-wall no longer becomes solid on top of the player
+    if they stand in its final cell; it waits until the player steps out.
+
+ -- Siposs Attila <sipiatti@gmail.com>  Fri, 18 Dec 2026 22:45:00 +0100
+
+tuxenstein (0.4.1) unstable; urgency=medium
+
+  * First Debian package. First-person raycasting penguin escape game:
+    three episodes of nine levels each (27 levels) with secret rooms and
+    secret levels, keycard doors, scientist bosses, four ice weapons,
+    fish and snow-pile pickups, several difficulty levels, high scores,
+    adjustable mouse sensitivity, sound effects and music. Hungarian and
+    English interface.
+
+ -- Siposs Attila <sipiatti@gmail.com>  Fri, 18 Dec 2026 21:45:00 +0100

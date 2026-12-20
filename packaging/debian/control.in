@@ -1,0 +1,22 @@
+Package: tuxenstein
+Version: @VERSION@
+Architecture: all
+Maintainer: @MAINTAINER@
+Installed-Size: @INSTALLED_SIZE@
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1), python3-numpy
+Section: games
+Priority: optional
+Homepage: https://github.com/sipiatti/tuxenstein
+Description: penguin first-person escape from an Antarctic under-ice base
+ Tuxenstein is a classic first-person raycasting action game. Evil
+ Antarctic researchers and the soldiers guarding them have locked Tux
+ deep inside their base under the ice. Tux only wants to defend his
+ territory: fight your way out level by level, find keycards, push
+ secret walls into hidden rooms and secret levels, and defeat the
+ scientist bosses.
+ .
+ Weapons: ice spike, snowball, ice rifle and ice-cube spreader; snow
+ piles are ammo and fish restore health. Three episodes of nine levels,
+ several difficulty levels, high scores, adjustable mouse sensitivity,
+ sound effects and music. Hungarian and English interface. All artwork
+ is drawn by code at run time.

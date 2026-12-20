@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Tuxenstein
+GenericName=Pingvines belső nézetes akciójáték
+GenericName[en]=Penguin first-person action game
+Comment=Szöktesd meg Tuxot a gonosz kutatók jég alatti bázisáról!
+Comment[en]=Help Tux escape from the evil researchers' under-ice base!
+Exec=tuxenstein
+Icon=tuxenstein
+Terminal=false
+Categories=Game;ActionGame;
+Keywords=pingvin;jég;antarktisz;akció;labirintus;penguin;ice;antarctic;action;fps;

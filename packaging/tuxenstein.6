@@ -1,0 +1,46 @@
+.TH TUXENSTEIN 6 "2026-12-18" "tuxenstein @VERSION@" "Games"
+.SH NAME
+tuxenstein \- penguin first-person escape from an Antarctic under-ice base
+.SH SYNOPSIS
+.B tuxenstein
+.RB [ \-\-fullscreen ]
+.RB [ \-\-mute ]
+.RB [ \-h | \-\-help ]
+.SH DESCRIPTION
+.B tuxenstein
+is a classic first-person raycasting action game. Evil Antarctic researchers
+and their soldiers have imprisoned Tux deep inside their base under the ice;
+he only wants to defend his territory and has to escape. Three episodes of nine
+levels each, keycard doors, secret walls leading to hidden rooms and secret
+levels, and scientist bosses.
+.PP
+Weapons are the ice spike (melee), snowball, ice rifle and ice-cube spreader.
+Snow piles give ammo, fish restore health. The interface is Hungarian or English.
+.SH OPTIONS
+.TP
+.B \-\-fullscreen
+Start in fullscreen mode.
+.TP
+.B \-\-mute
+Start with music and sound effects muted.
+.TP
+.BR \-h ", " \-\-help
+Show a short help and exit.
+.SH KEYS
+W/S or Up/Down move; A/D strafe; Left/Right turn; G toggles mouse look; Shift
+runs; Ctrl, F or the left mouse button fire; Space, E or the right mouse button
+open doors, push secret walls and use the lift; 1\-4 or the mouse wheel select
+the weapon; Tab toggles the minimap; Esc pauses; M or F5 toggles music, F6 (S in
+the menu) toggles sound effects; F11 toggles fullscreen.
+.SH FILES
+.TP
+.I ~/.local/share/tuxenstein/save.json
+Settings, high scores and progress (or
+.IR $XDG_DATA_HOME/tuxenstein ,
+or
+.IR $TUXENSTEIN_DATA_DIR ).
+.SH AUTHOR
+Siposs Attila <sipiatti@gmail.com>
+.SH LICENSE
+MIT (Expat); audio and icon CC0 1.0; the bundled font is under the
+SIL Open Font License 1.1.

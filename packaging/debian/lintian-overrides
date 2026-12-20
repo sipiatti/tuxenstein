@@ -1,0 +1,10 @@
+# The game bundles its own OFL font (Baloo 2); the game loads it from its own directory.
+tuxenstein: font-in-non-font-package [usr/share/tuxenstein/tuxenstein/assets/fonts/*]
+tuxenstein: font-outside-font-dir [usr/share/tuxenstein/tuxenstein/assets/fonts/*]
+# The OFL licence text is kept next to the bundled fonts, as the OFL requires it to travel with the fonts.
+tuxenstein: package-contains-documentation-outside-usr-share-doc [usr/share/tuxenstein/tuxenstein/assets/fonts/OFL.txt]
+# The real launcher is /usr/games/tuxenstein; /usr/bin/tuxenstein is only a compatibility symlink
+# so the command works even where /usr/games is not on PATH.
+tuxenstein: package-section-games-but-has-usr-bin
+# Python package directory inside the private module dir (/usr/share/<pkg>/<pkg>/), the usual layout.
+tuxenstein: repeated-path-segment tuxenstein [usr/share/tuxenstein/tuxenstein/]
